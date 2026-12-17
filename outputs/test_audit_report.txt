@@ -1,0 +1,8 @@
+Experiment: v8n_960_adamw
+Checkpoint SHA256: 2e900bc5725cbf9bb82448bbe1a68d89ad1734a33bc5a6e6ecc44d3822cc8d83
+mAP50: 0.6862 | mAP50-95: 0.5959
+Operating confidence: 0.50, matching IoU=0.5
+TP=256, FP=60, FN=105
+Interpret FP as extra/wrong-class detections; FN as missed/wrong-class ground-truth signs.
+Review test_error_examples.png for localization, small objects and class confusions.
+No claims of production driving safety or original 3-category leaderboard equivalence.

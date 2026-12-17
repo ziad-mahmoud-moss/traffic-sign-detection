@@ -1,0 +1,2 @@
+experiment,checkpoint,imgsz,map50,map50_95,ultralytics_precision,ultralytics_recall
+v8n_960_adamw,C:\Users\compumarts\Desktop\elevvo\Traffic_Sign_Detection\runs\train\v8n_960_adamw_5efdceadb0\weights\best.pt,960,0.6970673474891305,0.6154534727120139,0.6073901786854223,0.67174459318133

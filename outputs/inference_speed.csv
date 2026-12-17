@@ -1,0 +1,2 @@
+backend,device,imgsz,batch,precision,samples,mean_ms,median_ms,p95_ms,fps,scope
+PyTorch,0,960,1,FP32,50,63.392251998884596,62.01104998763185,77.66844999569001,15.774798472494638,Preloaded PIL image -> YOLO predict incl. preprocess/transfer/NMS; excludes disk/drawing/UI

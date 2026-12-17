@@ -1,0 +1,13 @@
+{
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "ultralytics": "8.3.231",
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "Pillow": "12.0.0",
+  "scikit-learn": "1.8.0",
+  "onnx": "1.19.1",
+  "onnxruntime": null
+}
