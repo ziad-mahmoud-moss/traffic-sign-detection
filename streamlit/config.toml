@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#9A6100"
+backgroundColor = "#F6F8FC"
+secondaryBackgroundColor = "#E9EDF5"
+textColor = "#142138"
+font = "sans serif"
+
+[server]
+maxUploadSize = 100
