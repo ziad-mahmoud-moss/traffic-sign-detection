@@ -1,0 +1,8 @@
+streamlit>=1.68.0
+ultralytics==8.3.231
+opencv-python
+pillow
+pandas
+numpy
+onnxruntime
+imageio-ffmpeg
